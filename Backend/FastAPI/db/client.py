@@ -13,13 +13,12 @@ from pymongo import MongoClient
 # Descomentar el db_client local o remoto correspondiente
 
 # Base de datos local MongoDB
-db_client = MongoClient().local
+# db_client = MongoClient().local
 
 # Clase en vídeo: https://youtu.be/_y9qQZXE24A?t=25470
 
 # Base de datos remota MongoDB Atlas (https://mongodb.com)
-# db_client = MongoClient(
-#     "mongodb+srv://<user>:<password>@<url>/?retryWrites=true&w=majority").test
+db_client = MongoClient("mongodb+srv://andres88nj_db_user:qtaSLi9ib9FggA5L@cluster0.qbstlau.mongodb.net/").test
 
 # Despliegue API en la nube:
 # Deta (deprecado) - https://www.deta.sh/
